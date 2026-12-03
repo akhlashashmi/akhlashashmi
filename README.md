@@ -1,14 +1,10 @@
-# Akhlas Ahmed
+### Akhlas Ahmed
 
 
 
 Cross-Platform Software Engineer  
 
 [akhlasahmed.dev](https://akhlasahmed.dev) · [LinkedIn](https://linkedin.com/in/akhlashashmi) · [Email](mailto:akhlasahmed.aka@gmail.com)
-
-
-
----
 
 
 
